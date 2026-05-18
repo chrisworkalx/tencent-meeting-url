@@ -1,0 +1,18 @@
+{"level":"info","message":"浏览器初始化完成"}
+{"level":"info","message":"服务器运行在 http://localhost:3001"}
+{"level":"info","message":"环境: development"}
+{"level":"info","message":"浏览器模式: 可视化模式"}
+{"level":"info","message":"浏览器初始化完成"}
+{"level":"info","message":"服务器运行在 http://localhost:3001"}
+{"level":"info","message":"环境: development"}
+{"level":"info","message":"浏览器模式: 可视化模式"}
+{"level":"info","message":"浏览器初始化完成"}
+{"level":"info","message":"服务器运行在 http://localhost:3002"}
+{"level":"info","message":"环境: development"}
+{"level":"info","message":"浏览器模式: 可视化模式"}
+{"level":"info","message":"收到登录请求"}
+{"level":"info","message":"成功获取saas_token"}
+{"level":"info","message":"请求完成，耗时: 7114ms"}
+{"level":"info","message":"收到登录请求"}
+{"level":"info","message":"成功获取saas_token"}
+{"level":"info","message":"请求完成，耗时: 5606ms"}

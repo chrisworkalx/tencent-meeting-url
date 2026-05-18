@@ -1,0 +1,222 @@
+{"level":"info","message":"主进程启动，PID: 38552","timestamp":"2026-05-18T10:50:48.693Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:50:48.695Z"}
+{"level":"info","message":"工作进程 38559 已启动","timestamp":"2026-05-18T10:50:48.754Z"}
+{"level":"info","message":"工作进程 38561 已启动","timestamp":"2026-05-18T10:50:48.754Z"}
+{"level":"info","message":"工作进程 38565 已启动","timestamp":"2026-05-18T10:50:48.754Z"}
+{"level":"info","message":"工作进程 38560 已启动","timestamp":"2026-05-18T10:50:48.755Z"}
+{"level":"info","message":"工作进程 38563 已启动","timestamp":"2026-05-18T10:50:48.755Z"}
+{"level":"info","message":"工作进程 38562 已启动","timestamp":"2026-05-18T10:50:48.756Z"}
+{"level":"info","message":"工作进程 38564 已启动","timestamp":"2026-05-18T10:50:48.757Z"}
+{"level":"info","message":"工作进程 38566 已启动","timestamp":"2026-05-18T10:50:48.779Z"}
+{"level":"info","message":"工作进程 38566 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.754Z"}
+{"level":"info","message":"工作进程 38565 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.751Z"}
+{"level":"info","message":"工作进程 38563 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.759Z"}
+{"level":"info","message":"工作进程 38561 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.757Z"}
+{"level":"info","message":"工作进程 38566 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.817Z"}
+{"level":"info","message":"工作进程 38560 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.797Z"}
+{"level":"info","message":"工作进程 38559 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.772Z"}
+{"level":"info","message":"工作进程 38565 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.825Z"}
+{"level":"info","message":"工作进程 38561 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.825Z"}
+{"level":"info","message":"工作进程 38564 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.778Z"}
+{"level":"info","message":"工作进程 38560 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.831Z"}
+{"level":"info","message":"工作进程 38562 浏览器初始化完成","timestamp":"2026-05-18T10:50:50.801Z"}
+{"level":"info","message":"工作进程 38559 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.838Z"}
+{"level":"info","message":"工作进程 38564 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.843Z"}
+{"level":"info","message":"工作进程 38562 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.844Z"}
+{"level":"info","message":"工作进程 38563 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:50.887Z"}
+{"level":"info","message":"主进程启动，PID: 38722","timestamp":"2026-05-18T10:50:55.009Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:50:55.010Z"}
+{"level":"info","message":"工作进程 38732 已启动","timestamp":"2026-05-18T10:50:55.056Z"}
+{"level":"info","message":"工作进程 38733 已启动","timestamp":"2026-05-18T10:50:55.060Z"}
+{"level":"info","message":"工作进程 38735 已启动","timestamp":"2026-05-18T10:50:55.060Z"}
+{"level":"info","message":"工作进程 38731 已启动","timestamp":"2026-05-18T10:50:55.064Z"}
+{"level":"info","message":"工作进程 38734 已启动","timestamp":"2026-05-18T10:50:55.064Z"}
+{"level":"info","message":"工作进程 38737 已启动","timestamp":"2026-05-18T10:50:55.064Z"}
+{"level":"info","message":"工作进程 38736 已启动","timestamp":"2026-05-18T10:50:55.068Z"}
+{"level":"info","message":"工作进程 38738 已启动","timestamp":"2026-05-18T10:50:55.081Z"}
+{"level":"info","message":"工作进程 38734 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.530Z"}
+{"level":"info","message":"工作进程 38734 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.554Z"}
+{"level":"info","message":"工作进程 38732 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.523Z"}
+{"level":"info","message":"工作进程 38732 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.568Z"}
+{"level":"info","message":"工作进程 38737 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.583Z"}
+{"level":"info","message":"工作进程 38737 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.589Z"}
+{"level":"info","message":"工作进程 38736 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.604Z"}
+{"level":"info","message":"工作进程 38736 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.614Z"}
+{"level":"info","message":"工作进程 38735 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.608Z"}
+{"level":"info","message":"工作进程 38735 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.623Z"}
+{"level":"info","message":"工作进程 38733 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.751Z"}
+{"level":"info","message":"工作进程 38733 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.760Z"}
+{"level":"info","message":"工作进程 38738 浏览器初始化完成","timestamp":"2026-05-18T10:50:56.975Z"}
+{"level":"info","message":"工作进程 38738 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:56.981Z"}
+{"level":"info","message":"工作进程 38731 浏览器初始化完成","timestamp":"2026-05-18T10:50:57.308Z"}
+{"level":"info","message":"工作进程 38731 运行在 http://localhost:3001","timestamp":"2026-05-18T10:50:57.317Z"}
+{"level":"info","message":"工作进程 38735 收到关闭信号","timestamp":"2026-05-18T10:52:21.680Z"}
+{"level":"info","message":"工作进程 38733 收到关闭信号","timestamp":"2026-05-18T10:52:21.684Z"}
+{"level":"info","message":"工作进程 38738 收到关闭信号","timestamp":"2026-05-18T10:52:21.680Z"}
+{"level":"info","message":"工作进程 38734 收到关闭信号","timestamp":"2026-05-18T10:52:21.682Z"}
+{"level":"info","message":"工作进程 38736 收到关闭信号","timestamp":"2026-05-18T10:52:21.680Z"}
+{"level":"info","message":"工作进程 38731 收到关闭信号","timestamp":"2026-05-18T10:52:21.686Z"}
+{"level":"info","message":"工作进程 38732 收到关闭信号","timestamp":"2026-05-18T10:52:21.686Z"}
+{"level":"info","message":"工作进程 38737 收到关闭信号","timestamp":"2026-05-18T10:52:21.688Z"}
+{"level":"info","message":"主进程启动，PID: 40471","timestamp":"2026-05-18T10:53:13.051Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:53:13.053Z"}
+{"level":"info","message":"工作进程 40476 已启动","timestamp":"2026-05-18T10:53:13.115Z"}
+{"level":"info","message":"工作进程 40473 已启动","timestamp":"2026-05-18T10:53:13.118Z"}
+{"level":"info","message":"工作进程 40477 已启动","timestamp":"2026-05-18T10:53:13.118Z"}
+{"level":"info","message":"工作进程 40478 已启动","timestamp":"2026-05-18T10:53:13.119Z"}
+{"level":"info","message":"工作进程 40472 已启动","timestamp":"2026-05-18T10:53:13.119Z"}
+{"level":"info","message":"工作进程 40479 已启动","timestamp":"2026-05-18T10:53:13.125Z"}
+{"level":"info","message":"工作进程 40474 已启动","timestamp":"2026-05-18T10:53:13.132Z"}
+{"level":"info","message":"工作进程 40475 已启动","timestamp":"2026-05-18T10:53:13.132Z"}
+{"level":"info","message":"工作进程 40479 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.574Z"}
+{"level":"info","message":"工作进程 40476 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.574Z"}
+{"level":"info","message":"工作进程 40474 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.574Z"}
+{"level":"info","message":"工作进程 40475 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.575Z"}
+{"level":"info","message":"工作进程 40473 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.576Z"}
+{"level":"info","message":"工作进程 40478 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.585Z"}
+{"level":"info","message":"工作进程 40477 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.586Z"}
+{"level":"info","message":"工作进程 40472 浏览器初始化完成","timestamp":"2026-05-18T10:53:15.581Z"}
+{"level":"info","message":"工作进程 40474 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.599Z"}
+{"level":"info","message":"工作进程 40479 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.600Z"}
+{"level":"info","message":"工作进程 40475 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.601Z"}
+{"level":"info","message":"工作进程 40473 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.601Z"}
+{"level":"info","message":"工作进程 40476 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.601Z"}
+{"level":"info","message":"工作进程 40477 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.604Z"}
+{"level":"info","message":"工作进程 40478 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.605Z"}
+{"level":"info","message":"工作进程 40472 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:15.606Z"}
+{"level":"info","message":"主进程启动，PID: 40834","timestamp":"2026-05-18T10:53:42.108Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:53:42.111Z"}
+{"level":"info","message":"工作进程 40887 已启动","timestamp":"2026-05-18T10:53:42.233Z"}
+{"level":"info","message":"工作进程 40888 已启动","timestamp":"2026-05-18T10:53:42.235Z"}
+{"level":"info","message":"工作进程 40890 已启动","timestamp":"2026-05-18T10:53:42.235Z"}
+{"level":"info","message":"工作进程 40891 已启动","timestamp":"2026-05-18T10:53:42.236Z"}
+{"level":"info","message":"工作进程 40892 已启动","timestamp":"2026-05-18T10:53:42.238Z"}
+{"level":"info","message":"工作进程 40889 已启动","timestamp":"2026-05-18T10:53:42.238Z"}
+{"level":"info","message":"工作进程 40893 已启动","timestamp":"2026-05-18T10:53:42.239Z"}
+{"level":"info","message":"工作进程 40894 已启动","timestamp":"2026-05-18T10:53:42.246Z"}
+{"level":"info","message":"工作进程 40893 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.677Z"}
+{"level":"info","message":"工作进程 40890 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.666Z"}
+{"level":"info","message":"工作进程 40891 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.675Z"}
+{"level":"info","message":"工作进程 40892 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.662Z"}
+{"level":"info","message":"工作进程 40889 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.675Z"}
+{"level":"info","message":"工作进程 40888 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.679Z"}
+{"level":"info","message":"工作进程 40887 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.703Z"}
+{"level":"info","message":"工作进程 40893 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.726Z"}
+{"level":"info","message":"工作进程 40891 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.731Z"}
+{"level":"info","message":"工作进程 40890 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.734Z"}
+{"level":"info","message":"工作进程 40888 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.735Z"}
+{"level":"info","message":"工作进程 40887 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.736Z"}
+{"level":"info","message":"工作进程 40892 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.733Z"}
+{"level":"info","message":"工作进程 40889 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.738Z"}
+{"level":"info","message":"工作进程 40894 浏览器初始化完成","timestamp":"2026-05-18T10:53:44.718Z"}
+{"level":"info","message":"工作进程 40894 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:44.784Z"}
+{"level":"info","message":"主进程启动，PID: 41356","timestamp":"2026-05-18T10:53:51.563Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:53:51.564Z"}
+{"level":"info","message":"工作进程 41363 已启动","timestamp":"2026-05-18T10:53:51.612Z"}
+{"level":"info","message":"工作进程 41362 已启动","timestamp":"2026-05-18T10:53:51.612Z"}
+{"level":"info","message":"工作进程 41361 已启动","timestamp":"2026-05-18T10:53:51.612Z"}
+{"level":"info","message":"工作进程 41365 已启动","timestamp":"2026-05-18T10:53:51.619Z"}
+{"level":"info","message":"工作进程 41360 已启动","timestamp":"2026-05-18T10:53:51.622Z"}
+{"level":"info","message":"工作进程 41366 已启动","timestamp":"2026-05-18T10:53:51.622Z"}
+{"level":"info","message":"工作进程 41364 已启动","timestamp":"2026-05-18T10:53:51.662Z"}
+{"level":"info","message":"工作进程 41367 已启动","timestamp":"2026-05-18T10:53:51.679Z"}
+{"level":"info","message":"工作进程 41361 浏览器初始化完成","timestamp":"2026-05-18T10:53:53.801Z"}
+{"level":"info","message":"工作进程 41361 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:53.865Z"}
+{"level":"info","message":"工作进程 41360 浏览器初始化完成","timestamp":"2026-05-18T10:53:53.899Z"}
+{"level":"info","message":"工作进程 41360 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:53.904Z"}
+{"level":"info","message":"工作进程 41365 浏览器初始化完成","timestamp":"2026-05-18T10:53:53.907Z"}
+{"level":"info","message":"工作进程 41365 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:53.912Z"}
+{"level":"info","message":"工作进程 41363 浏览器初始化完成","timestamp":"2026-05-18T10:53:53.901Z"}
+{"level":"info","message":"工作进程 41363 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:53.939Z"}
+{"level":"info","message":"工作进程 41362 浏览器初始化完成","timestamp":"2026-05-18T10:53:53.930Z"}
+{"level":"info","message":"工作进程 41362 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:53.947Z"}
+{"level":"info","message":"工作进程 41364 浏览器初始化完成","timestamp":"2026-05-18T10:53:54.333Z"}
+{"level":"info","message":"工作进程 41364 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:54.350Z"}
+{"level":"info","message":"工作进程 41367 浏览器初始化完成","timestamp":"2026-05-18T10:53:54.601Z"}
+{"level":"info","message":"工作进程 41367 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:54.669Z"}
+{"level":"info","message":"工作进程 41366 浏览器初始化完成","timestamp":"2026-05-18T10:53:54.627Z"}
+{"level":"info","message":"工作进程 41366 运行在 http://localhost:3001","timestamp":"2026-05-18T10:53:54.728Z"}
+{"level":"info","message":"主进程启动，PID: 44516","timestamp":"2026-05-18T10:54:52.657Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:54:52.659Z"}
+{"level":"info","message":"工作进程 44528 已启动","timestamp":"2026-05-18T10:54:52.712Z"}
+{"level":"info","message":"工作进程 44527 已启动","timestamp":"2026-05-18T10:54:52.713Z"}
+{"level":"info","message":"工作进程 44526 已启动","timestamp":"2026-05-18T10:54:52.715Z"}
+{"level":"info","message":"工作进程 44524 已启动","timestamp":"2026-05-18T10:54:52.718Z"}
+{"level":"info","message":"工作进程 44529 已启动","timestamp":"2026-05-18T10:54:52.722Z"}
+{"level":"info","message":"工作进程 44525 已启动","timestamp":"2026-05-18T10:54:52.730Z"}
+{"level":"info","message":"工作进程 44530 已启动","timestamp":"2026-05-18T10:54:52.731Z"}
+{"level":"info","message":"工作进程 44531 已启动","timestamp":"2026-05-18T10:54:52.735Z"}
+{"level":"info","message":"工作进程 44527 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.176Z"}
+{"level":"info","message":"工作进程 44531 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.192Z"}
+{"level":"info","message":"工作进程 44527 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.200Z"}
+{"level":"info","message":"工作进程 44531 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.202Z"}
+{"level":"info","message":"工作进程 44528 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.189Z"}
+{"level":"info","message":"工作进程 44528 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.212Z"}
+{"level":"info","message":"工作进程 44526 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.179Z"}
+{"level":"info","message":"工作进程 44526 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.324Z"}
+{"level":"info","message":"工作进程 44530 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.444Z"}
+{"level":"info","message":"工作进程 44530 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.474Z"}
+{"level":"info","message":"工作进程 44524 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.524Z"}
+{"level":"info","message":"工作进程 44524 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.530Z"}
+{"level":"info","message":"工作进程 44525 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.822Z"}
+{"level":"info","message":"工作进程 44529 浏览器初始化完成","timestamp":"2026-05-18T10:54:54.842Z"}
+{"level":"info","message":"工作进程 44525 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.847Z"}
+{"level":"info","message":"工作进程 44529 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:54.848Z"}
+{"level":"info","message":"主进程启动，PID: 45023","timestamp":"2026-05-18T10:54:57.561Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T10:54:57.563Z"}
+{"level":"info","message":"工作进程 45027 已启动","timestamp":"2026-05-18T10:54:57.605Z"}
+{"level":"info","message":"工作进程 45031 已启动","timestamp":"2026-05-18T10:54:57.606Z"}
+{"level":"info","message":"工作进程 45030 已启动","timestamp":"2026-05-18T10:54:57.612Z"}
+{"level":"info","message":"工作进程 45028 已启动","timestamp":"2026-05-18T10:54:57.612Z"}
+{"level":"info","message":"工作进程 45034 已启动","timestamp":"2026-05-18T10:54:57.617Z"}
+{"level":"info","message":"工作进程 45029 已启动","timestamp":"2026-05-18T10:54:57.625Z"}
+{"level":"info","message":"工作进程 45033 已启动","timestamp":"2026-05-18T10:54:57.629Z"}
+{"level":"info","message":"工作进程 45032 已启动","timestamp":"2026-05-18T10:54:57.640Z"}
+{"level":"info","message":"工作进程 45031 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.238Z"}
+{"level":"info","message":"工作进程 45031 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.246Z"}
+{"level":"info","message":"工作进程 45034 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.342Z"}
+{"level":"info","message":"工作进程 45034 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.365Z"}
+{"level":"info","message":"工作进程 45028 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.446Z"}
+{"level":"info","message":"工作进程 45027 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.483Z"}
+{"level":"info","message":"工作进程 45027 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.578Z"}
+{"level":"info","message":"工作进程 45028 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.593Z"}
+{"level":"info","message":"工作进程 45033 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.632Z"}
+{"level":"info","message":"工作进程 45033 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.719Z"}
+{"level":"info","message":"工作进程 45029 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.866Z"}
+{"level":"info","message":"工作进程 45029 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.903Z"}
+{"level":"info","message":"工作进程 45030 浏览器初始化完成","timestamp":"2026-05-18T10:54:59.912Z"}
+{"level":"info","message":"工作进程 45030 运行在 http://localhost:3001","timestamp":"2026-05-18T10:54:59.928Z"}
+{"level":"info","message":"工作进程 45032 浏览器初始化完成","timestamp":"2026-05-18T10:55:00.234Z"}
+{"level":"info","message":"工作进程 45032 运行在 http://localhost:3001","timestamp":"2026-05-18T10:55:00.243Z"}
+{"level":"error","message":"工作进程 45031 登录失败: page.waitForTimeout: Target page, context or browser has been closed","stack":"page.waitForTimeout: Target page, context or browser has been closed\n    at loginAndGetToken (/Users/fujs/Documents/demo/crypto/server-playwright.js:152:18)\n    at async file:///Users/fujs/Documents/demo/crypto/server-playwright.js:183:20","timestamp":"2026-05-18T10:55:10.379Z"}
+{"level":"info","message":"工作进程 45031 请求完成，耗时: 6213ms","timestamp":"2026-05-18T10:55:10.408Z"}
+{"level":"info","message":"工作进程 45028 成功获取saas_token","timestamp":"2026-05-18T11:02:11.843Z"}
+{"level":"info","message":"工作进程 45028 请求完成，耗时: 6270ms","timestamp":"2026-05-18T11:02:11.858Z"}
+{"level":"info","message":"主进程启动，PID: 61303","timestamp":"2026-05-18T11:30:44.836Z"}
+{"level":"info","message":"CPU 核心数: 8","timestamp":"2026-05-18T11:30:44.838Z"}
+{"level":"info","message":"工作进程 61316 已启动","timestamp":"2026-05-18T11:30:44.881Z"}
+{"level":"info","message":"工作进程 61311 已启动","timestamp":"2026-05-18T11:30:44.882Z"}
+{"level":"info","message":"工作进程 61312 已启动","timestamp":"2026-05-18T11:30:44.886Z"}
+{"level":"info","message":"工作进程 61313 已启动","timestamp":"2026-05-18T11:30:44.887Z"}
+{"level":"info","message":"工作进程 61314 已启动","timestamp":"2026-05-18T11:30:44.888Z"}
+{"level":"info","message":"工作进程 61310 已启动","timestamp":"2026-05-18T11:30:44.889Z"}
+{"level":"info","message":"工作进程 61315 已启动","timestamp":"2026-05-18T11:30:44.901Z"}
+{"level":"info","message":"工作进程 61317 已启动","timestamp":"2026-05-18T11:30:44.908Z"}
+{"level":"info","message":"工作进程 61314 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.269Z"}
+{"level":"info","message":"工作进程 61316 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.273Z"}
+{"level":"info","message":"工作进程 61311 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.273Z"}
+{"level":"info","message":"工作进程 61310 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.275Z"}
+{"level":"info","message":"工作进程 61315 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.274Z"}
+{"level":"info","message":"工作进程 61312 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.274Z"}
+{"level":"info","message":"工作进程 61317 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.274Z"}
+{"level":"info","message":"工作进程 61313 浏览器初始化完成","timestamp":"2026-05-18T11:30:47.273Z"}
+{"level":"info","message":"工作进程 61314 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.293Z"}
+{"level":"info","message":"工作进程 61316 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.296Z"}
+{"level":"info","message":"工作进程 61317 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.295Z"}
+{"level":"info","message":"工作进程 61313 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.296Z"}
+{"level":"info","message":"工作进程 61315 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.300Z"}
+{"level":"info","message":"工作进程 61311 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.300Z"}
+{"level":"info","message":"工作进程 61312 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.300Z"}
+{"level":"info","message":"工作进程 61310 运行在 http://localhost:3001","timestamp":"2026-05-18T11:30:47.302Z"}
+{"level":"info","message":"工作进程 61314 成功获取saas_token","timestamp":"2026-05-18T11:31:13.528Z"}
+{"level":"info","message":"工作进程 61314 请求完成，耗时: 6432ms","timestamp":"2026-05-18T11:31:13.541Z"}

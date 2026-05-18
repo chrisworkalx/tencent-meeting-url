@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  playwright-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: playwright-login-service:latest
+    container_name: playwright-login-service
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    volumes:
+      - ./logs:/app/logs
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
