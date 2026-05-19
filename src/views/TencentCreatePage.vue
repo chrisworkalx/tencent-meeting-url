@@ -2,6 +2,14 @@
   <div class="container">
     <h2>腾讯会议路径生成</h2>
     <el-form ref="formRef" :model="form" label-width="120px" class="form">
+
+      <el-form-item label="环境">
+        <el-radio-group v-model="form.env">
+          <el-radio value="uat" size="large">uat</el-radio>
+          <el-radio value="dev" size="large">dev</el-radio>
+        </el-radio-group>
+      </el-form-item>
+
       <el-form-item label="人员类型">
         <el-radio-group v-model="form.userType">
           <el-radio value="doctor" size="large">医生</el-radio>
@@ -53,9 +61,9 @@
       <el-form-item>
         <div class="flex justify-center gap-2">
           <el-button type="primary" @click="generateUrl">生成URL</el-button>
-          <el-button type="primary" @click="getPageToken"
+          <!-- <el-button type="primary" @click="getPageToken"
             >抓取网页token</el-button
-          >
+          > -->
         </div>
       </el-form-item>
     </el-form>
@@ -83,6 +91,7 @@ import MD5 from "crypto-js/md5";
 const formRef = ref(null);
 
 const form = reactive({
+  env: "uat",
   userType: "staff",
   isRemote: true,
   isH5: false,
@@ -97,12 +106,18 @@ const resultUrl = ref("");
 const pageUrl = {
   web: {
     remote:
-      "https://uatexhmpevent.astrazeneca.cn/ic_event_front/tencent-meeting-icase-playback?",
+      [
+        "https://uatexhmpevent.astrazeneca.cn/ic_event_front/tencent-meeting-icase-playback?",
+        "https://exh.imstech.com.cn/ic_event_front/tencent-meeting-icase-playback?"
+      ],
     local: "http://localhost:9529/tencent-meeting-icase-playback?",
   },
   h5: {
     remote:
-      "https://uatexhminiprogram.astrazeneca.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
+      [
+        "https://uatexhminiprogram.astrazeneca.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
+        "https://exh.imstech.com.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
+      ],
     local:
       "http://localhost:8080/exh_interactive/#/layout/interactive-case/interactive-case?",
   },
@@ -115,9 +130,9 @@ const generateUrl = () => {
 
   const h5SignStr = `id=${
     form.caseId
-  }&channel=tencent-meeting-case&loginType=${userType}&meetingId=${
+  }&channel=tencent-meeting-case&meetingId=${
     form.meetingId
-  }&token=${form.token.trim()}&ts=${Math.floor(Date.now() / 1000 - 10)}`
+  }&token=${form.token.trim()}`
     .trim()
     .replace(/\s+/g, "");
 
@@ -138,7 +153,7 @@ const generateUrl = () => {
   const sign = MD5(signInput).toString().toUpperCase();
 
   const mapUrlSource = pageUrl[isH5 ? "h5" : "web"];
-  const baseUrl = isRemote ? mapUrlSource.remote : mapUrlSource.local;
+  const baseUrl = isRemote ? mapUrlSource.remote[form.env === "uat" ? 0 : 1] : mapUrlSource.local;
   resultUrl.value = isH5
     ? baseUrl + h5SignStr
     : baseUrl + webSignStr + "&sign=" + sign;
