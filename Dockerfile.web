@@ -1,0 +1,9 @@
+FROM playwright-login-service:latest
+
+COPY dist/ /app/dist/
+
+RUN cd /app && npm install -g serve
+
+EXPOSE 5174
+
+CMD ["serve", "-s", "/app/dist", "-l", "5174"]
