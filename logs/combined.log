@@ -709,3 +709,23 @@
 {"level":"info","message":"工作进程 19 请求完成，耗时: 2ms","timestamp":"2026-05-19T10:38:04.189Z"}
 {"level":"error","message":"工作进程 19 登录失败: browser.newPage: Target page, context or browser has been closed","stack":"browser.newPage: Target page, context or browser has been closed\n    at loginAndGetToken (/app/server-playwright.js:121:28)\n    at /app/server-playwright.js:191:26\n    at Layer.handleRequest (/app/node_modules/router/lib/layer.js:152:17)\n    at next (/app/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/app/node_modules/router/lib/route.js:117:3)\n    at handle (/app/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/app/node_modules/router/lib/layer.js:152:17)\n    at /app/node_modules/router/index.js:295:15\n    at processParams (/app/node_modules/router/index.js:582:12)\n    at next (/app/node_modules/router/index.js:291:5)\n    at /app/node_modules/express-rate-limit/dist/index.mjs:970:7\n    at async file:///app/node_modules/express-rate-limit/dist/index.mjs:825:5","timestamp":"2026-05-19T10:39:29.569Z"}
 {"level":"info","message":"工作进程 19 请求完成，耗时: 1ms","timestamp":"2026-05-19T10:39:29.569Z"}
+{"level":"error","message":"工作进程 19 登录失败: browser.newPage: Target page, context or browser has been closed","stack":"browser.newPage: Target page, context or browser has been closed\n    at loginAndGetToken (/app/server-playwright.js:121:28)\n    at /app/server-playwright.js:191:26\n    at Layer.handleRequest (/app/node_modules/router/lib/layer.js:152:17)\n    at next (/app/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/app/node_modules/router/lib/route.js:117:3)\n    at handle (/app/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/app/node_modules/router/lib/layer.js:152:17)\n    at /app/node_modules/router/index.js:295:15\n    at processParams (/app/node_modules/router/index.js:582:12)\n    at next (/app/node_modules/router/index.js:291:5)\n    at /app/node_modules/express-rate-limit/dist/index.mjs:970:7\n    at async file:///app/node_modules/express-rate-limit/dist/index.mjs:825:5","timestamp":"2026-05-19T10:41:06.700Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 2ms","timestamp":"2026-05-19T10:41:06.701Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-19T10:42:18.418Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-19T10:42:18.419Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-19T10:42:18.445Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-19T10:42:18.445Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-19T10:42:19.103Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-19T10:42:19.104Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-19T10:42:19.111Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-19T10:42:19.111Z"}
+{"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-19T10:42:35.634Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 5165ms","timestamp":"2026-05-19T10:42:35.639Z"}
+{"level":"info","message":"工作进程 18 成功获取saas_token","timestamp":"2026-05-19T10:42:40.628Z"}
+{"level":"info","message":"工作进程 18 请求完成，耗时: 4966ms","timestamp":"2026-05-19T10:42:40.633Z"}
+{"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-19T10:42:45.783Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 5139ms","timestamp":"2026-05-19T10:42:45.787Z"}
+{"level":"info","message":"工作进程 18 成功获取saas_token","timestamp":"2026-05-19T10:42:53.267Z"}
+{"level":"info","message":"工作进程 18 请求完成，耗时: 4954ms","timestamp":"2026-05-19T10:42:53.272Z"}
+{"level":"info","message":"工作进程 18 成功获取saas_token","timestamp":"2026-05-19T10:43:06.357Z"}
+{"level":"info","message":"工作进程 18 请求完成，耗时: 5023ms","timestamp":"2026-05-19T10:43:06.365Z"}

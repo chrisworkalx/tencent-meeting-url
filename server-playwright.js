@@ -92,7 +92,6 @@ if (isMaster) {
           '--disable-software-rasterizer',
           '--disable-extensions',
           '--disable-plugins',
-          '--single-process',
           '--disable-features=VizDisplayCompositor',
           '--disable-ipc-flooding-protection',
           '--disable-background-timer-throttling',
@@ -109,14 +108,34 @@ if (isMaster) {
     }
   };
   
+  // 检查浏览器是否可用，不可用时重新初始化
+  const ensureBrowserReady = async () => {
+    if (!browserReady || !browser || browser.isConnected() === false) {
+      logger.warn(`工作进程 ${process.pid} 浏览器不可用，正在重新初始化...`);
+      if (browser) {
+        try {
+          await browser.close();
+        } catch (e) {
+          logger.warn(`工作进程 ${process.pid} 关闭旧浏览器实例时出错:`, e);
+        }
+      }
+      browser = null;
+      browserReady = false;
+      await initBrowser();
+    }
+  };
+
   // 登录并获取token
   const loginAndGetToken = async () => {
     let page = null;
     try {
+      // 确保浏览器可用
+      await ensureBrowserReady();
+
       if (!browserReady) {
         throw new Error('浏览器尚未就绪');
       }
-  
+
       // 创建新页面
       page = await browser.newPage({
         viewport: { width: 1280, height: 720 },
