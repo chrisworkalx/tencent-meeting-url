@@ -46,6 +46,22 @@
         <el-input v-model="form.salt" placeholder="请输入阙值"></el-input>
       </el-form-item>
 
+       <el-alert v-if="!form.isH5" type="info" show-icon :closable="false" class="mb-2">
+          <a class="text-[#409eff] underline" :href="`https://ncep-${form.env === 'uat' ? 'pre' : 'test'}.astrazeneca.cn/saas/login.html`" target="_blank">NCEP-{{ form.env }}网站去登录</a>
+        </el-alert>
+      <el-form-item label="username" prop="username" required>
+        <el-input
+          v-model="form.username"
+          placeholder="请输入username"
+        ></el-input>
+      </el-form-item>
+      <el-form-item label="password" prop="password" required>
+        <el-input
+          v-model="form.password"
+          placeholder="请输入password"
+        ></el-input>
+      </el-form-item>
+
       <el-form-item label="token" prop="token" required>
         <el-alert type="info" show-icon :closable="false" class="mb-2">
           <p class="text-[#f40]">注意员工类型token获取值是不同的</p>
@@ -58,11 +74,18 @@
         ></el-input>
       </el-form-item>
 
-      <el-form-item>
+      <el-form-item v-if="form.userType === 'staff' && !form.isH5">
         <div class="flex justify-center gap-2">
           <el-button type="primary" @click="generateUrl">生成URL</el-button>
           <el-button type="primary" @click="getPageToken"
-            >抓取网页token</el-button
+          :loading="loading1"
+          >
+            获取NCEP登录token</el-button
+          >
+          <el-button type="primary" @click="scatchToken"
+          :loading="loading2"
+          >
+            爬取NCEP登录token</el-button
           >
         </div>
       </el-form-item>
@@ -84,9 +107,12 @@
 </template>
 
 <script setup>
-import { ref, reactive } from "vue";
+import { ref, reactive, watch } from "vue";
 import { ElMessage } from "element-plus";
 import MD5 from "crypto-js/md5";
+
+const loading1 = ref(false);
+const loading2 = ref(false);
 
 const formRef = ref(null);
 
@@ -99,6 +125,20 @@ const form = reactive({
   meetingId: "1921762641458282496",
   salt: "Ncep9ab817fd4c2e4e7ba6652c4fa46af389",
   token: "1qaz2wsx3edc",
+  username: "KBVK630@astrazeneca.uat",
+  password: "Ncep2024++",
+});
+
+watch(() => [form.isH5, form.env], ([isH5, env], [prevIsH5, prevEnv]) => {
+  if(!isH5) {
+    if(env === "uat") {
+      form.username = "KBVK630@astrazeneca.uat";
+      form.password = "Ncep2024++";
+    } else {
+      form.username = "KKZR559@astrazeneca.uat.sitb";
+      form.password = "Ncep2024++";
+    }
+  }
 });
 
 const resultUrl = ref("");
@@ -171,47 +211,47 @@ const copyUrl = async () => {
     ElMessage.error("复制失败");
   }
 };
-const tryLogin = () =>
-  fetch("/api/access/pb/cmd/AccountServer/AccountLogin/Login", {
-    headers: {
-      accept: "application/json, text/plain, */*",
-      "accept-language": "en,zh-CN;q=0.9,zh;q=0.8",
-      authorization: "undefined",
-      "content-type": "application/json",
-      priority: "u=1, i",
-      "sec-ch-ua":
-        '"Google Chrome";v="147", "Not.A/Brand";v="8", "Chromium";v="147"',
-      "sec-ch-ua-mobile": "?0",
-      "sec-ch-ua-platform": '"macOS"',
-      "sec-fetch-dest": "empty",
-      "sec-fetch-mode": "cors",
-      "sec-fetch-site": "same-origin",
-      "x-nges-location":
-        "/saas/login.html?redirect_uri=https%253A%252F%252Fncep-pre.astrazeneca.cn%252Fsaas%252Fcustom.html%253Fcustom%253Dcustom_az_homePage%25253Freload%25253D1%2526wujie%253D%25252Fcustom%25252Faz%25252FhomePage.html%25253Freload%25253D1",
-    },
-    referrer:
-      "https://ncep-pre.astrazeneca.cn/saas/login.html?redirect_uri=https%3A%2F%2Fncep-pre.astrazeneca.cn%2Fsaas%2Fcustom.html%3Fcustom%3Dcustom_az_homePage%253Freload%253D1%26wujie%3D%252Fcustom%252Faz%252FhomePage.html%253Freload%253D1",
-    body: '{"header":{"version":"","flag":0},"body":{"seq":3,"cmd":"AccountServer/AccountLogin/Login","traceid":"ab83b917-a985-6284-395-19e3a7ca9c4","client":{"platform":2,"env":"","isTourist":49,"product":2,"adtag":"","version":"release/n_261.0.0_5-for-az--20260512193646"},"payload":{"account":"KBVK630@astrazeneca.uat","password":"Ncep2024++","login_type":"staff"}}}',
-    method: "POST",
-    mode: "cors",
-    credentials: "include",
-  })
-    .then((res) => res.json())
-    .then((data) => {
-      console.log(data, "登录成功");
-    });
 
-const getPageToken = async () => {
-//   tryLogin();
-    fetch('/api/login', {
+const scatchToken = async () => {
+  // playwrite抓包
+  loading2.value = true;
+    fetch('http://localhost:3001/api/login', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
-      }
+      },
+      body: JSON.stringify({
+        username: form.username,
+        password: form.password,
+        env: form.env,
+      })
     }).then(res => res.json())
     .then(data => {
       console.log(data, "登录成功");
       form.token = data.saas_token;
+    }).finally(() => {
+      loading2.value = false;
+    })
+}
+
+const getPageToken = async () => {
+  loading1.value = true;
+    fetch('http://localhost:3002/api/loginCheck', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        username: form.username,
+        password: form.password,
+        env: form.env,
+      })
+    }).then(res => res.json())
+    .then(data => {
+      console.log(data, "登录成功");
+      form.token = data.saas_token;
+    }).finally(() => {
+      loading1.value = false;
     })
 };
 </script>

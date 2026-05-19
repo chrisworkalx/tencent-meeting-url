@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "playwright": "node test-playwright.js",
-    "server": "nodemon server-playwright.js"
+    "server": "nodemon server-playwright.js",
+    "api": "nodemon server.js"
   },
   "keywords": [],
   "author": "",

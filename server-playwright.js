@@ -126,7 +126,7 @@ if (isMaster) {
   };
 
   // 登录并获取token
-  const loginAndGetToken = async () => {
+  const loginAndGetToken = async ({ username, password, env }) => {
     let page = null;
     try {
       // 确保浏览器可用
@@ -144,7 +144,7 @@ if (isMaster) {
       });
   
       // 导航到登录页面
-      const loginUrl = 'https://ncep-pre.astrazeneca.cn/saas/login.html';
+      const loginUrl = `https://ncep-${env === 'uat' ? 'pre' : 'test'}.astrazeneca.cn/saas/login.html`;
       await page.goto(loginUrl, {
         waitUntil: 'networkidle',
         timeout: 30000
@@ -161,10 +161,10 @@ if (isMaster) {
       }
   
       // 在第一个input框输入用户名
-      await inputs[0].fill('KBVK630@astrazeneca.uat');
+      await inputs[0].fill(username);
   
       // 在第二个input框输入密码
-      await inputs[1].fill('Ncep2024++');
+      await inputs[1].fill(password);
   
       // 尝试找到登录按钮
       const loginButton = await page.$('button[type="submit"], button:has-text("登录"), input[type="submit"]');
@@ -206,8 +206,9 @@ if (isMaster) {
   // API接口
   app.post('/api/login', async (req, res) => {
     const startTime = Date.now();
+    const { username, password, env } = req.body;
     
-    const result = await loginAndGetToken();
+    const result = await loginAndGetToken({ username, password, env });
     
     const responseTime = Date.now() - startTime;
     logger.info(`工作进程 ${process.pid} 请求完成，耗时: ${responseTime}ms`);
