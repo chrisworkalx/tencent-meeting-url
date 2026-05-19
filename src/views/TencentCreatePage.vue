@@ -61,9 +61,9 @@
       <el-form-item>
         <div class="flex justify-center gap-2">
           <el-button type="primary" @click="generateUrl">生成URL</el-button>
-          <!-- <el-button type="primary" @click="getPageToken"
+          <el-button type="primary" @click="getPageToken"
             >抓取网页token</el-button
-          > -->
+          >
         </div>
       </el-form-item>
     </el-form>

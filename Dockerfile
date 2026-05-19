@@ -1,16 +1,10 @@
 # 使用 Azure Microsoft 镜像（国内可访问）
-FROM mcr.microsoft.com/playwright:v1.40.0-jammy
+FROM mcr.microsoft.com/playwright:v1.60.0-jammy
 
 # 设置工作目录
 WORKDIR /app
 
-# 安装 Node.js（如果基础镜像没有）
-RUN apt-get update && apt-get install -y \
-    nodejs \
-    npm \
-    && rm -rf /var/lib/apt/lists/* \
-    && ln -sf /usr/bin/node /usr/local/bin/node \
-    && ln -sf /usr/bin/npm /usr/local/bin/npm
+# 基础镜像已包含 Node.js，无需额外安装
 
 # 设置环境变量
 ENV NODE_ENV=production

@@ -5,7 +5,8 @@ import winston from 'winston';
 import cluster from 'cluster';
 import os from 'os';
 
-const numCPUs = os.cpus().length;
+// 限制工作进程数量，避免过多浏览器实例导致内存不足
+const numCPUs = Math.min(os.cpus().length, 2);
 const isMaster = cluster.isPrimary;
 
 // 配置日志
@@ -90,7 +91,14 @@ if (isMaster) {
           '--disable-gpu',
           '--disable-software-rasterizer',
           '--disable-extensions',
-          '--disable-plugins'
+          '--disable-plugins',
+          '--single-process',
+          '--disable-features=VizDisplayCompositor',
+          '--disable-ipc-flooding-protection',
+          '--disable-background-timer-throttling',
+          '--disable-backgrounding-occluded-windows',
+          '--disable-renderer-backgrounding',
+          '--disable-features=TranslateUI,BlinkGenPropertyTrees'
         ]
       });
       browserReady = true;
