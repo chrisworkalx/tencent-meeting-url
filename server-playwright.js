@@ -237,7 +237,7 @@ if (isMaster) {
   
   // 启动服务器
   initBrowser().then(() => {
-    app.listen(PORT, () => {
+    app.listen(PORT, '0.0.0.0', () => {
       logger.info(`工作进程 ${process.pid} 运行在 http://localhost:${PORT}`);
     });
   });

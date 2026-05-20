@@ -27,3 +27,37 @@ services:
           memory: 2G
         reservations:
           memory: 1G
+    networks:
+      - app-network
+
+  cloudflared-web:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared-web
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --url http://web:5174
+    networks:
+      - app-network
+
+  cloudflared-api:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared-api
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --url http://playwright-service:3001
+    networks:
+      - app-network
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    image: crypto-web:latest
+    container_name: crypto-web
+    ports:
+      - "5174:5174"
+    restart: unless-stopped
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

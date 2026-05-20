@@ -1,18 +1,24 @@
-import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
+import { defineConfig } from "vite";
+import vue from "@vitejs/plugin-vue";
 
-export default defineConfig({
-  plugins: [vue()],
-  base: '/tencent-meeting',
-  server: {
-    proxy: {
-      '/api': {
-        // target: 'https://ncep-pre.astrazeneca.cn',
-        target: 'http://localhost:3001',
-        changeOrigin: true,
-        secure: false,
-        // rewrite: (path) => path.replace(/^\/api/, ''),
+export default defineConfig(({ command, mode }) => {
+  console.log(command, mode);
+  return {
+    plugins: [vue()],
+    base: mode === "development" ? "/" : "/tencent-meeting",
+    server: {
+      host: "0.0.0.0",
+      allowedHosts: ["localhost"],
+      port: 8080,
+      proxy: {
+        "/api": {
+          // target: 'https://ncep-pre.astrazeneca.cn',
+          target: "http://localhost:3001",
+          changeOrigin: true,
+          secure: false,
+          // rewrite: (path) => path.replace(/^\/api/, ''),
+        },
       },
     },
-  },
-})
+  };
+});

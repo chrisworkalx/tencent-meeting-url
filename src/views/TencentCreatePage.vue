@@ -215,7 +215,9 @@ const copyUrl = async () => {
 const scatchToken = async () => {
   // playwrite抓包
   loading2.value = true;
-    fetch('http://localhost:3001/api/login', {
+  // const devLoginApi = "http://localhost:3001/api/login"
+  const loginApi =  "https://controversial-forests-scoring-begin.trycloudflare.com/api/login"
+    fetch(loginApi, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'

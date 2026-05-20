@@ -1,0 +1,14 @@
+version: '3.9'
+
+services:
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+
+    container_name: cloudflared
+
+    restart: unless-stopped
+
+    command: tunnel --no-autoupdate --url http://host.docker.internal:5174
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
