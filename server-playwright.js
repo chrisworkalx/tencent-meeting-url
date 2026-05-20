@@ -319,7 +319,7 @@ if (isMaster) {
 
       saasToken = loginResponseData.body.payload.token;
 
-      if (!saasToken) {
+      if (saasToken) {
         res.json({ success: true, saas_token: saasToken });
       } else {
         res.json({ code: 400, success: false, message: "未能获取到saas_token" });
