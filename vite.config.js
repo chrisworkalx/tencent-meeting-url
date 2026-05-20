@@ -5,7 +5,8 @@ export default defineConfig(({ command, mode }) => {
   console.log(command, mode);
   return {
     plugins: [vue()],
-    base: mode === "development" ? "/" : "/tencent-meeting",
+    // base: mode === "development" ? "/" : "/tencent-meeting",
+    base: "/",
     server: {
       host: "0.0.0.0",
       allowedHosts: ["localhost"],
@@ -14,6 +15,7 @@ export default defineConfig(({ command, mode }) => {
         "/api": {
           // target: 'https://ncep-pre.astrazeneca.cn',
           target: "http://localhost:3001",
+          // target: "https://controversial-forests-scoring-begin.trycloudflare.com",
           changeOrigin: true,
           secure: false,
           // rewrite: (path) => path.replace(/^\/api/, ''),

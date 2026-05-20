@@ -20,6 +20,9 @@ RUN npm ci
 # 复制应用代码
 COPY server-playwright.js ./
 
+# 复制前端静态文件
+COPY dist/ ./dist/
+
 # 创建日志目录
 RUN mkdir -p /app/logs
 

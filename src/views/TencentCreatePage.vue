@@ -2,7 +2,6 @@
   <div class="container">
     <h2>腾讯会议路径生成</h2>
     <el-form ref="formRef" :model="form" label-width="120px" class="form">
-
       <el-form-item label="环境">
         <el-radio-group v-model="form.env">
           <el-radio value="uat" size="large">uat</el-radio>
@@ -46,9 +45,22 @@
         <el-input v-model="form.salt" placeholder="请输入阙值"></el-input>
       </el-form-item>
 
-       <el-alert v-if="!form.isH5" type="info" show-icon :closable="false" class="mb-2">
-          <a class="text-[#409eff] underline" :href="`https://ncep-${form.env === 'uat' ? 'pre' : 'test'}.astrazeneca.cn/saas/login.html`" target="_blank">NCEP-{{ form.env }}网站去登录</a>
-        </el-alert>
+      <el-alert
+        v-if="!form.isH5"
+        type="info"
+        show-icon
+        :closable="false"
+        class="mb-2"
+      >
+        <a
+          class="text-[#409eff] underline"
+          :href="`https://ncep-${
+            form.env === 'uat' ? 'pre' : 'test'
+          }.astrazeneca.cn/saas/login.html`"
+          target="_blank"
+          >NCEP-{{ form.env }}网站去登录</a
+        >
+      </el-alert>
       <el-form-item label="username" prop="username" required>
         <el-input
           v-model="form.username"
@@ -73,21 +85,33 @@
           placeholder="请输入token"
         ></el-input>
       </el-form-item>
-
+       <i class="el-icon-upload el-icon--right"></i>
       <el-form-item v-if="form.userType === 'staff' && !form.isH5">
         <div class="flex justify-center gap-2">
-          <el-button type="primary" @click="generateUrl">生成URL</el-button>
-          <el-button type="primary" @click="getPageToken"
-          :loading="loading1"
-          >
-            获取NCEP登录token</el-button
-          >
-          <el-button type="primary" @click="scatchToken"
-          :loading="loading2"
-          >
+          <el-button @click="getPageToken" :loading="loading1">
+            快速获取NCEP登录token
+            <el-popover
+            placement="top-start"
+            title="注意"
+            width="200"
+            trigger="hover"
+            content="这种方式获取可能因为发版会存在时效性。"
+            >
+            <template #reference>
+                <ElIcon class="ml-2">
+                  <InfoFilled />
+                </ElIcon>
+              </template>
+              </el-popover>
+            </el-button>
+
+          <el-button type="primary" @click="scatchToken" :loading="loading2">
             爬取NCEP登录token</el-button
           >
         </div>
+      </el-form-item>
+      <el-form-item>
+        <el-button type="primary" @click="generateUrl">生成URL</el-button>
       </el-form-item>
     </el-form>
 
@@ -108,8 +132,10 @@
 
 <script setup>
 import { ref, reactive, watch } from "vue";
-import { ElMessage } from "element-plus";
+import { ElMessage, ElPopover } from "element-plus";
 import MD5 from "crypto-js/md5";
+import { ElIcon } from "element-plus";
+import { InfoFilled } from '@element-plus/icons-vue'
 
 const loading1 = ref(false);
 const loading2 = ref(false);
@@ -129,35 +155,36 @@ const form = reactive({
   password: "Ncep2024++",
 });
 
-watch(() => [form.isH5, form.env], ([isH5, env], [prevIsH5, prevEnv]) => {
-  if(!isH5) {
-    if(env === "uat") {
-      form.username = "KBVK630@astrazeneca.uat";
-      form.password = "Ncep2024++";
-    } else {
-      form.username = "KKZR559@astrazeneca.uat.sitb";
-      form.password = "Ncep2024++";
+watch(
+  () => [form.isH5, form.env],
+  ([isH5, env], [prevIsH5, prevEnv]) => {
+    if (!isH5) {
+      if (env === "uat") {
+        form.username = "KBVK630@astrazeneca.uat";
+        form.password = "Ncep2024++";
+      } else {
+        form.username = "KKZR559@astrazeneca.uat.sitb";
+        form.password = "Ncep2024++";
+      }
     }
   }
-});
+);
 
 const resultUrl = ref("");
 
 const pageUrl = {
   web: {
-    remote:
-      [
-        "https://uatexhmpevent.astrazeneca.cn/ic_event_front/tencent-meeting-icase-playback?",
-        "https://exh.imstech.com.cn/ic_event_front/tencent-meeting-icase-playback?"
-      ],
+    remote: [
+      "https://uatexhmpevent.astrazeneca.cn/ic_event_front/tencent-meeting-icase-playback?",
+      "https://exh.imstech.com.cn/ic_event_front/tencent-meeting-icase-playback?",
+    ],
     local: "http://localhost:9529/tencent-meeting-icase-playback?",
   },
   h5: {
-    remote:
-      [
-        "https://uatexhminiprogram.astrazeneca.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
-        "https://exh.imstech.com.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
-      ],
+    remote: [
+      "https://uatexhminiprogram.astrazeneca.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
+      "https://exh.imstech.com.cn/tc-meeting-icase/#/layout/interactive-case/interactive-case?",
+    ],
     local:
       "http://localhost:8080/exh_interactive/#/layout/interactive-case/interactive-case?",
   },
@@ -168,9 +195,7 @@ const generateUrl = () => {
   const isRemote = form.isRemote;
   const isH5 = form.isH5;
 
-  const h5SignStr = `id=${
-    form.caseId
-  }&channel=tencent-meeting-case&meetingId=${
+  const h5SignStr = `id=${form.caseId}&channel=tencent-meeting-case&meetingId=${
     form.meetingId
   }&token=${form.token.trim()}`
     .trim()
@@ -193,7 +218,9 @@ const generateUrl = () => {
   const sign = MD5(signInput).toString().toUpperCase();
 
   const mapUrlSource = pageUrl[isH5 ? "h5" : "web"];
-  const baseUrl = isRemote ? mapUrlSource.remote[form.env === "uat" ? 0 : 1] : mapUrlSource.local;
+  const baseUrl = isRemote
+    ? mapUrlSource.remote[form.env === "uat" ? 0 : 1]
+    : mapUrlSource.local;
   resultUrl.value = isH5
     ? baseUrl + h5SignStr
     : baseUrl + webSignStr + "&sign=" + sign;
@@ -216,45 +243,70 @@ const scatchToken = async () => {
   // playwrite抓包
   loading2.value = true;
   // const devLoginApi = "http://localhost:3001/api/login"
-  const loginApi =  "https://controversial-forests-scoring-begin.trycloudflare.com/api/login"
-    fetch(loginApi, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        username: form.username,
-        password: form.password,
-        env: form.env,
-      })
-    }).then(res => res.json())
-    .then(data => {
+  // const loginApi =  "https://controversial-forests-scoring-begin.trycloudflare.com/api/login"
+  fetch("/api/login", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      username: form.username,
+      password: form.password,
+      env: form.env,
+    }),
+  })
+    .then((res) => {
+      if (res.status !== 200) {
+        throw new Error(res.statusText);
+      }
+      return res.json();
+    })
+    .then((data) => {
       console.log(data, "登录成功");
       form.token = data.saas_token;
-    }).finally(() => {
-      loading2.value = false;
+      ElMessage.success("获取成功");
     })
-}
+    .catch((err) => {
+      ElMessage.error(err.message || "获取失败");
+    })
+    .finally(() => {
+      loading2.value = false;
+    });
+};
 
 const getPageToken = async () => {
   loading1.value = true;
-    fetch('http://localhost:3002/api/loginCheck', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        username: form.username,
-        password: form.password,
-        env: form.env,
-      })
-    }).then(res => res.json())
-    .then(data => {
-      console.log(data, "登录成功");
-      form.token = data.saas_token;
-    }).finally(() => {
-      loading1.value = false;
+  fetch("/api/loginCheck", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      username: form.username,
+      password: form.password,
+      env: form.env,
+    }),
+  })
+    .then((res) => {
+      if (res.status !== 200) {
+        throw new Error(res.statusText);
+      }
+      return res.json();
     })
+    .then((data) => {
+      console.log(data, "登录成功");
+      if (!data.success) {
+        throw new Error(data.message || "登录失败");
+      }
+      form.token = data.saas_token;
+      ElMessage.success("抓取成功");
+    })
+    .catch((err) => {
+      ElMessage.error(err.message || "抓取失败");
+    })
+    .finally(() => {
+      loading1.value = false;
+    });
 };
 </script>
 
