@@ -46,7 +46,6 @@
       </el-form-item>
 
       <el-alert
-        v-if="!form.isH5"
         type="info"
         show-icon
         :closable="false"
@@ -81,12 +80,12 @@
         <el-input
           type="textarea"
           v-model="form.token"
-          :rows="4"
+          :rows="6"
           placeholder="请输入token"
         ></el-input>
       </el-form-item>
        <i class="el-icon-upload el-icon--right"></i>
-      <el-form-item v-if="form.userType === 'staff' && !form.isH5">
+      <el-form-item>
         <div class="flex justify-center gap-2">
           <el-button @click="getPageToken" :loading="loading1">
             快速获取NCEP登录token
@@ -147,7 +146,7 @@ const form = reactive({
   userType: "staff",
   isRemote: true,
   isH5: false,
-  caseId: "1982704828143431681",
+  caseId: "",
   meetingId: "1921762641458282496",
   salt: "Ncep9ab817fd4c2e4e7ba6652c4fa46af389",
   token: "1qaz2wsx3edc",
@@ -156,18 +155,19 @@ const form = reactive({
 });
 
 watch(
-  () => [form.isH5, form.env],
-  ([isH5, env], [prevIsH5, prevEnv]) => {
-    if (!isH5) {
-      if (env === "uat") {
-        form.username = "KBVK630@astrazeneca.uat";
-        form.password = "Ncep2024++";
-      } else {
-        form.username = "KKZR559@astrazeneca.uat.sitb";
-        form.password = "Ncep2024++";
-      }
+  () => form.env,
+  (env) => {
+    if (env === "uat") {
+      form.username = "KBVK630@astrazeneca.uat";
+      form.password = "Ncep2024++";
+      form.caseId = "1982704828143431681";
+    } else {
+      form.username = "KKZR559@astrazeneca.uat.sitb";
+      form.password = "Ncep2024++";
+      form.caseId = "2046109884249341953";
     }
-  }
+  },
+  { immediate: true }
 );
 
 const resultUrl = ref("");
@@ -195,35 +195,18 @@ const generateUrl = () => {
   const isRemote = form.isRemote;
   const isH5 = form.isH5;
 
-  const h5SignStr = `id=${form.caseId}&channel=tencent-meeting-case&meetingId=${
-    form.meetingId
-  }&token=${form.token.trim()}`
+  const signStr = `caseId=${form.caseId}&channel=tencent-meeting-case&displayInteractingResultType=1&isDisplayInteractingParticipants=2&loginType=${userType}&meetingId=${form.meetingId}&token=${form.token}&ts=${Math.floor(Date.now() / 1000 - 10)}`
     .trim()
     .replace(/\s+/g, "");
 
-  const webSignStr =
-    "caseId=" +
-    form.caseId +
-    "&channel=tencent-meeting-case" +
-    "&displayInteractingResultType=1&isDisplayInteractingParticipants=2&loginType=" +
-    userType +
-    "&meetingId=" +
-    form.meetingId +
-    "&token=" +
-    form.token.trim() +
-    "&ts=" +
-    Math.floor(Date.now() / 1000 - 10);
-
-  const signInput = webSignStr + form.salt;
+  const signInput = signStr + form.salt;
   const sign = MD5(signInput).toString().toUpperCase();
 
   const mapUrlSource = pageUrl[isH5 ? "h5" : "web"];
   const baseUrl = isRemote
     ? mapUrlSource.remote[form.env === "uat" ? 0 : 1]
     : mapUrlSource.local;
-  resultUrl.value = isH5
-    ? baseUrl + h5SignStr
-    : baseUrl + webSignStr + "&sign=" + sign;
+  resultUrl.value = baseUrl + signStr + "&sign=" + sign;
 };
 
 const copyUrl = async () => {

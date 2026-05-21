@@ -2426,3 +2426,17 @@
 {"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-20T08:12:22.051Z"}
 {"level":"info","message":"工作进程 18 成功获取saas_token","timestamp":"2026-05-20T08:13:31.067Z"}
 {"level":"info","message":"工作进程 18 请求完成，耗时: 5134ms","timestamp":"2026-05-20T08:13:31.071Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-20T08:16:45.230Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-20T08:16:45.231Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-20T08:16:45.252Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-20T08:16:45.262Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-20T08:16:45.812Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-20T08:16:45.813Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-20T08:16:45.833Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-20T08:16:45.833Z"}
+{"level":"info","message":"工作进程 18 成功获取saas_token","timestamp":"2026-05-20T08:45:56.920Z"}
+{"level":"info","message":"工作进程 18 请求完成，耗时: 5909ms","timestamp":"2026-05-20T08:45:56.926Z"}
+{"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-20T09:37:03.050Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 5206ms","timestamp":"2026-05-20T09:37:03.061Z"}
+{"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-20T15:14:14.363Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 6109ms","timestamp":"2026-05-20T15:14:14.367Z"}
