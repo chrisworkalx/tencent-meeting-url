@@ -1,7 +1,7 @@
 <template>
   <div class="container">
     <h2>腾讯会议路径生成</h2>
-    <el-form ref="formRef" :model="form" label-width="120px" class="form">
+    <el-form ref="formRef" :model="form" label-width="140px" class="form">
       <el-form-item label="环境">
         <el-radio-group v-model="form.env">
           <el-radio value="uat" size="large">uat</el-radio>
@@ -32,6 +32,12 @@
 
       <el-form-item label="病例ID" prop="caseId" required>
         <el-input v-model="form.caseId" placeholder="请输入病例ID"></el-input>
+      </el-form-item>
+      <el-form-item label="是否显示全国人数" prop="isShowGlobal" required>
+        <el-radio-group v-model="form.isShowGlobal">
+          <el-radio value="1">是</el-radio>
+          <el-radio value="0">否</el-radio>
+        </el-radio-group>
       </el-form-item>
 
       <el-form-item label="会议ID" prop="meetingId" required>
@@ -87,26 +93,28 @@
        <i class="el-icon-upload el-icon--right"></i>
       <el-form-item>
         <div class="flex justify-center gap-2">
-          <el-button @click="getPageToken" :loading="loading1">
+          <el-button @click.stop="getPageToken" :loading="loading1">
             快速获取NCEP登录token
             <el-popover
             placement="top-start"
             title="注意"
             width="200"
-            trigger="hover"
+            trigger="click"
             content="这种方式获取可能因为发版会存在时效性。"
             >
             <template #reference>
-                <ElIcon class="ml-2">
-                  <InfoFilled />
-                </ElIcon>
+                <div class="h-full w-[40px] py-4" @click.stop>
+                    <ElIcon class="ml-2">
+                    <InfoFilled />
+                  </ElIcon>
+                  </div>
               </template>
               </el-popover>
             </el-button>
 
-          <el-button type="primary" @click="scatchToken" :loading="loading2">
+          <!-- <el-button type="primary" @click="scatchToken" :loading="loading2">
             爬取NCEP登录token</el-button
-          >
+          > -->
         </div>
       </el-form-item>
       <el-form-item>
@@ -152,6 +160,7 @@ const form = reactive({
   token: "1qaz2wsx3edc",
   username: "KBVK630@astrazeneca.uat",
   password: "Ncep2024++",
+  isShowGlobal: '1'
 });
 
 watch(
@@ -195,7 +204,10 @@ const generateUrl = () => {
   const isRemote = form.isRemote;
   const isH5 = form.isH5;
 
-  const signStr = `caseId=${form.caseId}&channel=tencent-meeting-case&displayInteractingResultType=1&isDisplayInteractingParticipants=2&loginType=${userType}&meetingId=${form.meetingId}&token=${form.token}&ts=${Math.floor(Date.now() / 1000 - 10)}`
+
+  // https://exh.imstech.com.cn/ic_event_front/tencent-meeting-icase-playback?channel=tencent-meeting-case&isSync=0&displayInteractingResultType=0&isDisplayInteractingParticipants=2
+
+  const signStr = `caseId=${form.caseId}&channel=tencent-meeting-case&displayInteractingResultType=${form.isShowGlobal}&isDisplayInteractingParticipants=2&loginType=${userType}&meetingId=${form.meetingId}&token=${form.token}&ts=${Math.floor(Date.now() / 1000 - 10)}`
     .trim()
     .replace(/\s+/g, "");
 

@@ -5,8 +5,8 @@ export default defineConfig(({ command, mode }) => {
   console.log(command, mode);
   return {
     plugins: [vue()],
-    // base: mode === "development" ? "/" : "/tencent-meeting",
-    base: "/",
+    base: mode === "development" ? "/" : "/tencent-doc-guide",
+    // base: "/",
     server: {
       host: "0.0.0.0",
       allowedHosts: ["localhost"],

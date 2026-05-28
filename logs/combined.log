@@ -2440,3 +2440,93 @@
 {"level":"info","message":"工作进程 19 请求完成，耗时: 5206ms","timestamp":"2026-05-20T09:37:03.061Z"}
 {"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-20T15:14:14.363Z"}
 {"level":"info","message":"工作进程 19 请求完成，耗时: 6109ms","timestamp":"2026-05-20T15:14:14.367Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-21T08:59:49.192Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-21T08:59:49.194Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-21T08:59:49.224Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-21T08:59:49.225Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-21T08:59:50.152Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-21T08:59:50.153Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-21T08:59:50.164Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-21T08:59:50.165Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-21T09:01:01.897Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-21T09:01:01.898Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-21T09:01:01.927Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-21T09:01:01.929Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-21T09:01:02.538Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-21T09:01:02.538Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-21T09:01:02.552Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-21T09:01:02.553Z"}
+{"level":"info","message":"工作进程 19 成功获取saas_token","timestamp":"2026-05-22T03:43:26.670Z"}
+{"level":"info","message":"工作进程 19 请求完成，耗时: 6178ms","timestamp":"2026-05-22T03:43:26.674Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-25T05:57:42.274Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-25T05:57:42.278Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-25T05:57:42.297Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-25T05:57:42.298Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-25T05:57:42.781Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-25T05:57:42.782Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-25T05:57:42.790Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-25T05:57:42.790Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-26T02:33:38.242Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-26T02:33:38.243Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-26T02:33:38.261Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-26T02:33:38.262Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-26T02:33:38.572Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-26T02:33:38.573Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-26T02:33:38.580Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-26T02:33:38.580Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:27:12.483Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:27:12.500Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:27:12.564Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-27T06:27:12.569Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-27T06:27:13.148Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:27:13.148Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:27:13.157Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-27T06:27:13.157Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:34:18.621Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:34:18.625Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-27T06:34:18.643Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:34:18.643Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:34:19.144Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-27T06:34:19.144Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:34:19.152Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-27T06:34:19.152Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:35:16.699Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:35:16.702Z"}
+{"level":"info","message":"工作进程 17 已启动","timestamp":"2026-05-27T06:35:16.718Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:35:16.719Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:35:17.186Z"}
+{"level":"info","message":"工作进程 17 浏览器初始化完成","timestamp":"2026-05-27T06:35:17.186Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:35:17.195Z"}
+{"level":"info","message":"工作进程 17 运行在 http://localhost:3001","timestamp":"2026-05-27T06:35:17.195Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:35:46.834Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:35:46.839Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:35:46.858Z"}
+{"level":"info","message":"工作进程 17 已启动","timestamp":"2026-05-27T06:35:46.859Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:35:47.334Z"}
+{"level":"info","message":"工作进程 17 浏览器初始化完成","timestamp":"2026-05-27T06:35:47.334Z"}
+{"level":"info","message":"工作进程 17 运行在 http://localhost:3001","timestamp":"2026-05-27T06:35:47.342Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:35:47.342Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:37:40.397Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:37:40.402Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:37:40.423Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-27T06:37:40.423Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:37:40.987Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-27T06:37:40.987Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:37:40.996Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-27T06:37:40.996Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:38:37.060Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:38:37.064Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-27T06:38:37.084Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:38:37.084Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-27T06:38:37.557Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:38:37.557Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-27T06:38:37.565Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:38:37.565Z"}
+{"level":"info","message":"主进程启动，PID: 1","timestamp":"2026-05-27T06:39:24.733Z"}
+{"level":"info","message":"CPU 核心数: 2","timestamp":"2026-05-27T06:39:24.735Z"}
+{"level":"info","message":"工作进程 18 已启动","timestamp":"2026-05-27T06:39:24.752Z"}
+{"level":"info","message":"工作进程 19 已启动","timestamp":"2026-05-27T06:39:24.753Z"}
+{"level":"info","message":"工作进程 18 浏览器初始化完成","timestamp":"2026-05-27T06:39:25.318Z"}
+{"level":"info","message":"工作进程 19 浏览器初始化完成","timestamp":"2026-05-27T06:39:25.318Z"}
+{"level":"info","message":"工作进程 18 运行在 http://localhost:3001","timestamp":"2026-05-27T06:39:25.330Z"}
+{"level":"info","message":"工作进程 19 运行在 http://localhost:3001","timestamp":"2026-05-27T06:39:25.331Z"}
